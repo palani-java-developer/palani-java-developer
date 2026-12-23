@@ -78,9 +78,8 @@ Open to collaborating on:
 
 ## 📫 Connect With Me
 
-- LinkedIn: [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
 - GitHub: [Your GitHub Profile](YOUR_GITHUB_URL)
-- Email: [Your Professional Email](mailto:YOUR_EMAIL)
+- Email: [Your Professional Email](mailto:palanijavadeveloper@gmail.com)
 
 ---
 
