@@ -110,3 +110,11 @@ Open to collaborating on:
 ![Agentic AI](https://img.shields.io/badge/Agentic_AI-7B61FF?style=for-the-badge)
 ![LLM](https://img.shields.io/badge/LLM_Integration-412991?style=for-the-badge)
 ![Spring AI](https://img.shields.io/badge/Spring_AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+
+
+### Cloud, DevOps & Search
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
