@@ -79,7 +79,7 @@ Open to collaborating on:
 ## 📫 Connect With Me
 
 - GitHub: [Your GitHub Profile](YOUR_GITHUB_URL)
-- Email: [Your Professional Email](mailto:palanijavadeveloper@gmail.com)
+- Email: palanijavadeveloper@gmail.com
 
 ---
 
